@@ -1,0 +1,1 @@
+{"version":2,"entries":[{"package":"core","rootUri":"../../packages/reducenow_core/","packageUri":"lib/"},{"package":"datasource","rootUri":"../../packages/reducenow_datasource/","packageUri":"lib/"},{"package":"domain","rootUri":"../../packages/reducenow_domain/","packageUri":"lib/"},{"package":"social_media_manager","rootUri":"../","packageUri":"lib/"}]}
